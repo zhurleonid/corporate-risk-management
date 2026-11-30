@@ -16,6 +16,7 @@ Leonid Zhuravlev
 | [Homework 5](homework_5/) | Scenario analysis of a delta-hedged spread-squared option: worst-case and weighted scenario risk measures | [hw5_code.ipynb](homework_5/hw5_code.ipynb) | [hw5_written.ipynb](homework_5/hw5_written.ipynb) |
 | [Homework 6](homework_6/) | Stress test of a market-cap-weighted MSFT/AAPL portfolio: 5-sigma shock fed through EWMA, shocked 10-day VaR vs the square-root-of-time VaR and regulatory capital | [hw6_code.ipynb](homework_6/hw6_code.ipynb) | [hw6_written.ipynb](homework_6/hw6_written.ipynb) |
 | [Homework 7](homework_7/) | Extreme value theory, two sheets: [Part 1](homework_7/part1_evt_theory/) theory (no GEV limit for a finite discrete variable, GPD limits for the uniform and normal), handwritten; [Part 2](homework_7/part2_evt_practice/) S&P 500 VaR for alpha up to 0.9999: empirical, normal-EWMA, GEV block maxima, GPD | [part2](homework_7/part2_evt_practice/hw7_part2_code.ipynb) | [part2](homework_7/part2_evt_practice/hw7_part2_written.ipynb) |
+| [Homework 8](homework_8/) | Model risk, two sheets: [Part 1](homework_8/part1_calibration/) calibrating a two-period binomial tree to two ATM calls, the set of calibrated volatilities and the model risk of a K = 90 call, handwritten; [Part 2](homework_8/part2_var_ci/) AAPL one-day VaR with confidence intervals: chi-square interval with known mean, simulation with unknown mean and variance | [part2](homework_8/part2_var_ci/hw8_part2_code.ipynb) | [part2](homework_8/part2_var_ci/hw8_part2_written.ipynb) |
 
 ## How a homework is put together
 
